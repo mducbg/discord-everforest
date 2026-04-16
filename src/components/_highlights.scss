@@ -1,0 +1,73 @@
+// Everforest highlight.js theme
+// Adapted from various everforest ports
+
+.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 0.5em;
+  background: $bg2;
+  color: $fg;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: $grey1;
+  font-style: italic;
+}
+
+.hljs-variable,
+.hljs-template-variable,
+.hljs-attribute,
+.hljs-tag,
+.hljs-name,
+.hljs-regexp,
+.hljs-link,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class {
+  color: $red;
+}
+
+.hljs-number,
+.hljs-meta,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params {
+  color: $orange;
+}
+
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet {
+  color: $green;
+}
+
+.hljs-title,
+.hljs-section {
+  color: $yellow;
+}
+
+.hljs-keyword,
+.hljs-selector-tag {
+  color: $purple;
+}
+
+.hljs-deletion {
+  color: $bg2;
+  background-color: $red;
+}
+
+.hljs-addition {
+  color: $bg2;
+  background-color: $green;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: bold;
+}

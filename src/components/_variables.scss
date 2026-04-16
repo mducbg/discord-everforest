@@ -1,0 +1,336 @@
+& {
+  --brand-100: #{lighten($green, math.div(90%, 2))};
+  --brand-130: #{lighten($green, math.div(85%, 2))};
+  --brand-160: #{lighten($green, math.div(80%, 2))};
+  --brand-200: #{lighten($green, math.div(75%, 2))};
+  --brand-230: #{lighten($green, math.div(70%, 2))};
+  --brand-260: #{lighten($green, math.div(65%, 2))};
+  --brand-300: #{lighten($green, math.div(60%, 2))};
+  --brand-330: #{lighten($green, math.div(50%, 2))};
+  --brand-360: #{lighten($green, math.div(40%, 2))};
+  --brand-400: #{lighten($green, math.div(30%, 2))};
+  --brand-430: #{lighten($green, math.div(20%, 2))};
+  --brand-460: #{lighten($green, math.div(10%, 2))};
+  --brand-500: #{$brand} !important;
+  --brand-530: #{darken($brand, math.div(10%, 2))};
+  --brand-560: #{darken($brand, math.div(20%, 2))};
+  --brand-600: #{darken($brand, math.div(30%, 2))};
+  --brand-630: #{darken($brand, math.div(40%, 2))};
+  --brand-660: #{darken($brand, math.div(50%, 2))};
+  --brand-700: #{darken($brand, math.div(60%, 2))};
+  --brand-730: #{darken($brand, math.div(65%, 2))};
+  --brand-760: #{darken($brand, math.div(70%, 2))};
+  --brand-800: #{darken($brand, math.div(75%, 2))};
+  --brand-830: #{darken($brand, math.div(80%, 2))};
+  --brand-860: #{darken($brand, math.div(85%, 2))};
+  --brand-900: #{darken($brand, math.div(90%, 2))};
+  // similar to other brand colors, except alpha only
+  --brand-05a: #{adjust-color($brand, $alpha: -0.95)};
+  --brand-10a: #{adjust-color($brand, $alpha: -0.9)};
+  --brand-15a: #{adjust-color($brand, $alpha: -0.85)};
+  --brand-20a: #{adjust-color($brand, $alpha: -0.8)};
+  --brand-25a: #{adjust-color($brand, $alpha: -0.75)};
+  --brand-30a: #{adjust-color($brand, $alpha: -0.7)};
+  --brand-35a: #{adjust-color($brand, $alpha: -0.65)};
+  --brand-40a: #{adjust-color($brand, $alpha: -0.6)};
+  --brand-45a: #{adjust-color($brand, $alpha: -0.55)};
+  --brand-50a: #{adjust-color($brand, $alpha: -0.5)};
+  --brand-55a: #{adjust-color($brand, $alpha: -0.45)};
+  --brand-60a: #{adjust-color($brand, $alpha: -0.4)};
+  --brand-65a: #{adjust-color($brand, $alpha: -0.35)};
+  --brand-70a: #{adjust-color($brand, $alpha: -0.3)};
+  --brand-75a: #{adjust-color($brand, $alpha: -0.25)};
+  --brand-80a: #{adjust-color($brand, $alpha: -0.2)};
+  --brand-85a: #{adjust-color($brand, $alpha: -0.15)};
+  --brand-90a: #{adjust-color($brand, $alpha: -0.1)};
+  --brand-95a: #{adjust-color($brand, $alpha: -0.05)};
+
+  --__header-bar-background: #{$bg1} !important;
+
+  --text-default: #{$fg};
+  --text-muted: #{mix($fg, $bg5, 60%)} !important;
+  --text-link: #{$blue} !important;
+  --text-brand: #{$brand};
+  --text-strong: #{$fg} !important;
+  --text-subtle: #{mix($fg, $bg5, 80%)};
+
+  --text-feedback-positive: #{$green};
+  --text-feedback-critical: #{$red};
+  --text-feedback-warning: #{$yellow};
+  --text-feedback-info: #{$blue};
+
+  --message-reacted-background-default: #{adjust-color($brand, $alpha: -0.7)} !important;
+  --message-reacted-text-default: #{$brand};
+
+  --opacity-blurple-8: #{adjust-color($brand, $alpha: -0.92)};
+  --opacity-blurple-16: #{adjust-color($brand, $alpha: -0.84)};
+  --opacity-blurple-24: #{adjust-color($brand, $alpha: -0.76)};
+  --opacity-blurple-32: #{adjust-color($brand, $alpha: -0.68)};
+  --opacity-blurple-60: #{adjust-color($brand, $alpha: -0.4)};
+  --blurple-50: #{$brand};
+  --blurple-60: #{darken($brand, math.div(20%, 2))};
+
+  // TODO: `2025_04_desktop_refresh_fast_follows` "Darker Guild List Background"
+  --app-frame-background: #{darken($bg0, 2%)};
+
+  --background-secondary-alt: #{darken($bg2, 1%)} !important;
+  --background-accent: #{$bg4} !important;
+  --background-surface-highest: #{$bg3} !important;
+  --background-surface-higher: #{darken($bg3, 3%)} !important;
+  --background-surface-high: #{$bg2} !important;
+
+  --background-base-lowest: #{$bg0} !important;
+  --background-base-lower: #{$bg1} !important;
+  --background-base-low: #{darken($bg2, 1%)} !important;
+  --bg-surface-raised: #{$bg1};
+  --background-gradient-highest: #{darken($bg2, 1%)};
+  --home-background: #{$bg2};
+
+  --chat-background: #{$bg2};
+  --chat-background-default: #{$bg2};
+  --chat-border: #{$bg0};
+  --chat-text-muted: #{mix($fg, $bg5, 60%)};
+
+  --checkbox-icon-active: #{$bg0};
+  --checkbox-border-default: #{$grey0};
+
+  --radio-thumb-background-active: #{$bg0};
+
+  --border-muted: #{$bg3};
+  --border-strong: #{$bg1};
+  --border-normal: #{$bg0};
+  --border-subtle: #{$bg2} !important;
+  --background-mod-muted: #{adjust-color($bg5, $alpha: -0.95)};
+  --background-mod-normal: #{adjust-color($bg5, $alpha: -0.85)};
+  --background-mod-subtle: #{adjust-color($bg5, $alpha: -0.75)} !important;
+  --background-mod-strong: #{adjust-color($bg5, $alpha: -0.55)} !important;
+  --custom-channel-members-bg: #{$bg1};
+  --custom-status-bubble-background: #{$bg0} !important;
+  --custom-status-bubble-background-color: #{$bg1} !important;
+  --card-background-default: #{$bg3} !important;
+
+  --background-feedback-positive: #{adjust-color($green, $alpha: -0.85)};
+  --icon-feedback-positive: #{$green};
+
+  --background-feedback-warning: #{adjust-color($yellow, $alpha: -0.85)};
+  --icon-feedback-warning: #{$yellow};
+
+  --background-feedback-critical: #{adjust-color($red, $alpha: -0.85)};
+  --icon-feedback-critical: #{$red};
+
+  --background-feedback-info: #{adjust-color($aqua, $alpha: -0.85)};
+  --icon-feedback-info: #{$aqua};
+
+  --background-feedback-notification: #{$red};
+  --icon-feedback-notification: #{$red};
+  --badge-notification-background: #{$red};
+
+  --status-positive: #{$green};
+  --status-positive-background: #{$green};
+  --status-positive-text: #{$bg2};
+
+  --status-warning: #{$yellow};
+  --status-warning-background: #{$yellow};
+  --status-warning-text: #{$bg2};
+
+  --status-danger: #{$red};
+
+  // colorWarning
+  --black-500: #{$bg0};
+
+  --green-360: #{$green};
+  --green-300: #{$green};
+  --yellow-360: #{$yellow};
+  --yellow-300: #{$yellow};
+  --red-400: #{$red};
+  --red-430: #{darken($red, 10%)};
+  --red-500: #{darken($red, 15%)};
+  --blue-500: #{darken($blue, 10%)};
+  --blue-530: #{darken($blue, 15%)};
+
+  --primary-100: #{mix($fg, $bg5, 80%)};
+  --primary-200: #{mix($fg, $bg5, 60%)};
+  --primary-300: #{mix($fg, $bg5, 80%)};
+  --primary-400: #{mix($fg, $bg5, 80%)};
+  --primary-630: #{$bg3};
+  --primary-700: #{$bg4};
+  --primary-800: #{$bg0};
+
+  --white: #{$fg};
+  --white-500: #{$fg};
+
+  --guild-boosting-pink: #{$purple};
+  --guild-boosting-blue: #{$blue};
+  --guild-boosting-purple: #{$purple};
+  --premium-perk-yellow: #{$yellow};
+  --premium-perk-purple: #{$purple};
+  --premium-perk-dark-blue: #{darken($blue, math.div(20%, 2))};
+  --premium-perk-light-blue: #{lighten($blue, math.div(10%, 2))};
+  --premium-perk-blue: #{$blue};
+  --premium-perk-green: #{$green};
+  --premium-perk-pink: #{$purple};
+  --premium-perk-orange: #{$orange};
+
+  --premium-tier-0-blue: #{$blue};
+  --premium-tier-0-purple: #{$purple};
+
+  --premium-tier-1-blue-for-gradients: #{$blue};
+  --premium-tier-1-dark-blue-for-gradients: #{$blue};
+
+  --premium-tier-2-purple-for-gradients: #{darken($purple, math.div(20%, 2))};
+  --premium-tier-2-purple-for-gradients-2: #{$purple};
+  --premium-tier-2-pink-for-gradients: #{$purple};
+
+  --control-primary-background-default: #{$brand};
+  --control-primary-background-hover: #{darken($brand, math.div(15%, 2))};
+  --control-primary-background-active: #{darken($brand, math.div(25%, 2))};
+
+  --control-secondary-background-default: #{$bg4} !important;
+  --control-secondary-background-hover: #{darken($bg4, math.div(10%, 2))};
+  --control-secondary-background-active: #{darken($bg4, math.div(15%, 2))};
+  --control-secondary-border-default: #{$bg3};
+  --control-secondary-text-default: #{$fg} !important;
+  --control-secondary-text-hover: #{$fg};
+
+  --control-critical-primary-background-default: #{$red};
+  --control-critical-primary-background-hover: #{darken($red, math.div(10%, 2))};
+  --control-critical-primary-background-active: #{darken(
+      $red,
+      math.div(20%, 2)
+    )};
+  --control-critical-primary-text-default: #{$bg2};
+  --control-critical-primary-text-hover: #{$bg2};
+
+  --control-critical-secondary-background-default: transparent;
+  --control-critical-secondary-background-hover: #{darken(
+      $red,
+      math.div(5%, 2)
+    )};
+  --control-critical-secondary-background-active: #{darken(
+      $red,
+      math.div(10%, 2)
+    )};
+  --control-critical-secondary-border-default: #{$red};
+  --control-critical-secondary-border-hover: #{darken($red, math.div(5%, 2))};
+  --control-critical-secondary-border-active: #{darken($red, math.div(5%, 2))};
+  --control-critical-secondary-text-default: #{$fg};
+  --control-critical-secondary-text-hover: #{$bg2};
+  --control-critical-secondary-text-active: #{$bg2};
+
+  --control-connected-background-default: #{$green};
+  --control-connected-background-hover: #{darken($green, math.div(10%, 2))};
+  --control-connected-background-active: #{darken($green, math.div(15%, 2))};
+  --control-connected-border-default: #{$green};
+  --control-connected-border-hover: #{darken($green, math.div(5%, 2))};
+  --control-connected-border-active: #{darken($green, math.div(5%, 2))};
+
+  // discord still uses the button-outline naming for some variables for some reason?
+  --button-outline-primary-text: #{$fg};
+
+  --button-outline-brand-text: #{$fg};
+  --button-outline-brand-background-hover: #{darken($brand, math.div(5%, 2))};
+  --button-outline-brand-border-active: #{darken($brand, math.div(5%, 2))};
+
+  --modal-background: #{$bg2} !important;
+  --modal-footer-background: #{$bg2};
+
+  --scrollbar-thin-thumb: #{$brand};
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #{$brand};
+  --scrollbar-auto-track: #{$bg0};
+
+  --scrollbar-auto-scrollbar-color-thumb: #{$brand};
+  --scrollbar-auto-scrollbar-color-track: #{$bg0};
+
+  --input-background-default: #{$bg0};
+  --input-text-default: #{$fg};
+  --input-placeholder-text-default: #{mix($fg, $bg5, 80%)};
+  --input-border-default: #{$grey0};
+
+  --logo-primary: #{$fg};
+
+  --control-brand-foreground: #{$brand};
+  --control-brand-foreground-new: #{$brand};
+  --mention-foreground: #{$brand};
+  --mention-background: #{adjust-color($brand, $alpha: -0.7)};
+
+  --message-mentioned-background-default: #{adjust-color($yellow, $alpha: -0.9)};
+  --message-mentioned-background-hover: #{adjust-color($yellow, $alpha: -0.92)};
+  --message-background-hover: #{adjust-color($bg0, $alpha: -0.7)} !important;
+  --message-automod-background-default: #{adjust-color(
+      $orange,
+      $alpha: -0.95
+    )};
+  --message-automod-background-hover: #{adjust-color($orange, $alpha: -0.9)};
+  --message-highlight-background-default: #{adjust-color($brand, $alpha: -0.92)};
+  --message-highlight-background-hover: #{adjust-color($brand, $alpha: -0.94)};
+
+  --background-code: #{$bg2};
+
+  --channels-default: #{darken(mix($fg, $bg5, 60%), 5%)} !important;
+  --channel-icon: #{darken(mix($fg, $bg5, 60%), 5%)} !important;
+  --channel-text-area-placeholder: #{adjust-color($fg, $alpha: -0.5)};
+  --channeltextarea-background: #{$bg1};
+
+  --icon-muted: #{darken(mix($fg, $bg5, 60%), 5%)} !important;
+  --icon-voice-muted: #{$red};
+  --icon-default: #{$fg};
+  --icon-strong: #{$fg};
+  --icon-subtle: #{mix($fg, $bg5, 80%)};
+
+  --textbox-markdown-syntax: #{$grey0};
+
+  --spoiler-revealed-background: #{$bg3};
+  --spoiler-hidden-background: #{$bg5};
+
+  --__adaptive-focus-ring-color: #{$brand};
+
+  --interactive-icon-default: #{$fg} !important;
+  --interactive-icon-hover: #{$fg};
+  --interactive-icon-active: #{$fg};
+  --interactive-text-default: #{$fg} !important;
+  --interactive-text-hover: #{$fg};
+  --interactive-text-active: #{$fg};
+  --interactive-muted: #{$grey0};
+
+  --interactive-background-hover: #{adjust-color($grey2, $alpha: -0.85)};
+  --interactive-background-selected: #{adjust-color($grey0, $alpha: -0.8)};
+  --interactive-background-active: #{adjust-color($fg, $alpha: -0.83)};
+
+  --__spoiler-background-color--hidden: #{$bg5};
+  --__spoiler-warning-background-color: #{lighten($bg5, 5%)};
+
+  --user-profile-overlay-background: #{$bg1};
+  --user-profile-overlay-background-hover: #{$bg3};
+
+  --plum-23: #{$bg2};
+
+  --badge-text-brand: #{$bg2};
+
+  --text-status-online: #{$green};
+  --text-status-idle: #{$yellow};
+  --text-status-dnd: #{$red};
+  --text-status-offline: #{mix($fg, $bg5, 80%)};
+
+  --icon-status-online: #{$green};
+  --icon-status-idle: #{$yellow};
+  --icon-status-dnd: #{$red};
+  --icon-status-offline: #{mix($fg, $bg5, 80%)};
+
+  --twitch: #{darken($purple, 10%)};
+  --playstation: #{darken($blue, 10%)};
+  --spotify: #{$green};
+
+  --notice-background-critical: #{$red};
+  --notice-background-info: #{$blue};
+  --notice-background-positive: #{$green};
+  --notice-background-warning: #{$yellow};
+  --notice-text-critical: #{$bg0};
+  --notice-text-info: #{$bg0};
+  --notice-text-positive: #{$bg0};
+  --notice-text-warning: #{$bg0};
+}
+
+::selection {
+  background-color: #{rgba($brand, 0.6)};
+}

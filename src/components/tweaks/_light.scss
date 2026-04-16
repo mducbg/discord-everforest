@@ -1,0 +1,13 @@
+& {
+  // flip (Discord light mode uses in places where contrast is good)
+  --white: #{$bg0} !important;
+  --white-500: #{$bg0} !important;
+
+  --black-500: #{$fg} !important;
+}
+
+// Exception
+div[class*="tooltipGrey_"] {
+  --white-500: #{$fg};
+  --white: #{$fg};
+}

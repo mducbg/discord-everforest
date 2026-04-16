@@ -1,0 +1,27 @@
+{
+  "name": "everforest-discord",
+  "version": "0.1.0",
+  "description": "Everforest theme for Discord",
+  "repository": "https://github.com/sainnhe/everforest",
+  "license": "MIT",
+  "author": {
+    "name": "Everforest Org",
+    "email": "core@everforest.com"
+  },
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && sass -I node_modules --no-charset --no-source-map src:dist",
+    "release": "mkdir -p dist && sass -I node_modules --style=compressed --no-charset --no-source-map src:dist",
+    "watch": "mkdir -p dist && sass -I node_modules --no-charset --no-source-map src:dist -w",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": ">=6",
+    "lint-staged": ">=10",
+    "prettier": "^3.0.0",
+    "sass": "^1.55.0"
+  },
+  "lint-staged": {
+    "*.{js,sass,scss}": "prettier --write"
+  }
+}
