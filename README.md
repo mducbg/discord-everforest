@@ -1,7 +1,6 @@
 # Everforest for Discord
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/sainnhe/everforest/master/assets/everforest.png" width="400" alt="Logo"/><br/>
 	🌲 A peaceful and forest-like theme for <a href="https://discord.com/">Discord</a>
 </p>
 
@@ -16,7 +15,7 @@
 5. Paste the following into the file:
 
 ```css
-@import url("https://ducnm.github.io/everforest-discord/dist/everforest-dark-medium.theme.css");
+@import url("https://raw.githubusercontent.com/mducbg/discord-everforest/refs/heads/main/theme/everforest-dark-medium.theme.css");
 ```
 
 ### Supported Flavours
